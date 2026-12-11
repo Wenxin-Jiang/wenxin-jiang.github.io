@@ -6,6 +6,11 @@ author_profile: true
 ---
 
 ## Refereed Conference/Journal Publications
+1. *VeriPort: Automated and Verified Patch Backporting at Scale*.
+Ghebremichael*, **Jiang***, Lysenko, Barslev, Enck, Karpravelos.  
+Proceedings of the 55th IEEE/ACM International Conference on Software Engineering: Software Engineering in Practice track (ICSE-SEIP) 2027.  
+<a href="https://arxiv.org/abs/2606.22704"><i class="fas fa-file-pdf"></i></a>
+
 1. *AI Failure in the Eyes of the Downstream Developer: A First Look at Concerns, Practices, and Challenges*.   
 Gao, Zahedi, **Jiang**, Lin, Davis, and Treude  
  Empirical Software Engineering (EMSE) 2026.  
@@ -130,11 +135,6 @@ arXiv 2026.
 Davis, **Jiang**, Synovic, Thiruvathukal.  
 arXiv 2026.  
 <a href="{{ site.url }}/files/publications/DavisJiangSynovicThiruvathukal-OpenSourceClosedSoftwareFactory-TechReport2026.pdf"><i class="fas fa-file-pdf"></i></a>
-
-1. *VeriPort: Automated and Verified Patch Backporting at Scale*.
-Ghebremichael*, **Jiang***, Lysenko, Barslev, Enck, Karpravelos.  
-arXiv 2026.  
-<a href="https://arxiv.org/abs/2606.22704"><i class="fas fa-file-pdf"></i></a>
 
 
 1. *Large Language Models for Energy-Efficient Code: Emerging Results and Future Directions*.   
